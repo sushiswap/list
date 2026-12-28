@@ -808,6 +808,14 @@
     "symbol": "VAI"
   },
   {
+    "address": "0x2AbE412185365e04BA3998C894Fc616Ee58E8b89",
+    "chainId": 56,
+    "decimals": 18,
+    "logoURI": "https://raw.githubusercontent.com/sushiswap/list/master/logos/token-logos/network/bsc/0x2AbE412185365e04BA3998C894Fc616Ee58E8b89.png",
+    "name": "Vestria",
+    "symbol": "VRIA"
+  },
+  {
     "address": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
     "chainId": 56,
     "decimals": 18,
